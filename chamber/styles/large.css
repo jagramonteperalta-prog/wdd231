@@ -73,3 +73,8 @@ form {
 .membership-cards {
     margin-top: 3rem;
 }
+
+.membership-cards h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}

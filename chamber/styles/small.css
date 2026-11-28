@@ -240,6 +240,45 @@ main h2 {
     display: none;
 }
 
+.membership-cards {
+    display: grid;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.membership-card {
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #f5f5f5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.membership-card h2 {
+    margin-top: 0;
+}
+
+.membership-card button {
+    padding: 0.5rem 1rem;
+    font: inherit;
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 footer {
     margin-top: 2rem;
     padding: 1.5rem;
@@ -274,4 +313,58 @@ footer {
 #spotlight-container .member-card h3 {
     color: #003893;
     margin-top: 0;
+}
+
+form {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form label {
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.75rem;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font: inherit;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+dialog {
+    padding: 2rem;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+dialog button {
+    padding: 0.5rem 1rem;
+    font: inherit;
+    cursor: pointer;
 }

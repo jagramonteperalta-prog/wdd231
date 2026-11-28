@@ -63,15 +63,12 @@
 .membership-cards {
     grid-template-columns: repeat(2, 1fr);
     max-width: 1000px;
+    margin-top: 3rem;
 }
 
 form {
     max-width: 700px;
     margin: 0 auto;
-}
-
-.membership-cards {
-    margin-top: 3rem;
 }
 
 .membership-cards h2 {

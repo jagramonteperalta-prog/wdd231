@@ -1,0 +1,135 @@
+:root {
+    --primary-color: #123F3A;
+    --secondary-color: #C94F35;
+    --white: #FFFFFF;
+    --light-gray: #EEEADF;
+    --dark-text: #123f3a;
+
+    --sage-dark: #5A6D66;
+    --forest-sage: #41645A;
+    --sand: #d9d7b2;
+    --light-sage: #C3D4C9;
+    --pale-sage: #D0DED5;
+    --cream: #F8F6EF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-text);
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.1rem;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+section h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--seccondary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.color-card {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--pale-sage);
+    border-radius: 8px;
+    background-color: var(--white);
+}
+
+.color-swatch {
+    width: 100%;
+    height: 60px;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.color-swatch.blue {
+    background-color: var(--primary-color);
+}
+
+.color-swatch.red {
+    background-color: var(--seccondary-color);
+}
+
+.color-swatch.white {
+    background-color: var(--white);
+    border: 1px solid #ccc;
+}
+
+.typography-example {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-left: 5px solid var(--forest-sage);
+    background-color: var(--pale-sage);
+}
+
+.typography-example h3 {
+    margin-top: 0;
+}
+
+.typography-example p {
+    margin-bottom: 0;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.25rem;
+}
+
+@media (min-width: 768px) {
+    .color-card {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        column-gap: 1.5rem;
+        align-items: center;
+    }
+
+    .color-swatch {
+        grid-row: span 3;
+        height: 100px;
+        margin-bottom: 0;
+    }
+}

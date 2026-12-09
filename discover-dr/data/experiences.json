@@ -1,0 +1,107 @@
+[
+    {
+        "name": "27 Charcos de Damajagua",
+        "category": "Adventure",
+        "location": "Puerto Plata",
+        "description": "Explore a series of beautiful waterfalls and natural pools surrounded by tropical vegetation.",
+        "image": "images/adventure.jpeg"
+    },
+    {
+        "name": "Pico Duarte Hiking",
+        "category": "Adventure",
+        "location": "Cordillera Central",
+        "description": "Challenge yourself with a hike through the Caribbean's highest mountain and enjoy spectacular natural scenery.",
+        "image": "images/pico-duarte.jpg"
+    },
+    {
+        "name": "Salto El Limón",
+        "category": "Adventure",
+        "location": "Samaná",
+        "description": "Hike through lush tropical vegetation to discover one of the Dominican Republic's most beautiful waterfalls.",
+        "image": "images/adventure.jpeg"
+    },
+    {
+        "name": "Los Tres Ojos",
+        "category": "Nature",
+        "location": "Santo Domingo Este",
+        "description": "Explore a spectacular system of underground limestone caves featuring beautiful freshwater lakes and fascinating natural formations.",
+        "image": "images/los-tres-ojos.webp"
+    },
+    {
+        "name": "Bahía de las Águilas",
+        "category": "Beaches",
+        "location": "Pedernales",
+        "description": "Discover one of the Dominican Republic's most spectacular beaches, famous for its pristine white sand, turquoise waters, and untouched natural beauty.",
+        "image": "images/bahia-de-las-aguilas.jpeg"
+    },
+    {
+        "name": "Zona Colonial Walking Tour",
+        "category": "Culture",
+        "location": "Santo Domingo",
+        "description": "Walk through historic streets, discover colonial architecture, and learn about the history of the oldest European city in the Americas.",
+        "image": "images/zona-colonial.jpg"
+    },
+    {
+        "name": "Kitesurfing in Cabarete",
+        "category": "Adventure",
+        "location": "Cabarete, Puerto Plata",
+        "description": "Experience the excitement of kitesurfing in a destination famous for its wind and water sports.",
+        "image": "images/kitesurfing.jpg"
+    },
+    {
+        "name": "La Vega Carnival",
+        "category": "Culture",
+        "location": "La Vega",
+        "description": "Experience colorful costumes, traditional masks, music, and one of the country's most famous carnival celebrations.",
+        "image": "images/culture.webp"
+    },
+    {
+        "name": "Merengue and Bachata",
+        "category": "Culture",
+        "location": "Across the Dominican Republic",
+        "description": "Experience the rhythms of merengue and bachata through music, dancing, and local celebrations.",
+        "image": "images/bailes.jpg"
+    },
+    {
+        "name": "Cayo Levantado",
+        "category": "Beaches",
+        "location": "Samaná",
+        "description": "Visit a beautiful tropical island known for its white-sand beaches and clear Caribbean waters.",
+        "image": "images/cayo-levantado.jpg"
+    },
+    {
+        "name": "Snorkeling in Bayahibe",
+        "category": "Water Activities",
+        "location": "Bayahibe",
+        "description": "Discover colorful marine life and explore the beautiful underwater world of the Caribbean.",
+        "image": "images/snorkeling.jpg"
+    },
+    {
+        "name": "Traditional Dominican Cuisine",
+        "category": "Food",
+        "location": "Across the Dominican Republic",
+        "description": "Taste traditional dishes such as La Bandera, mangú, sancocho, and other Dominican favorites.",
+        "image": "images/food.jpg"
+    },
+    {
+        "name": "Los Haitises National Park",
+        "category": "Nature",
+        "location": "Samaná and Hato Mayor",
+        "description": "Explore mangrove forests, limestone formations, caves, and beautiful natural landscapes.",
+        "image": "images/los-haitises.jpg"
+    },
+    {
+        "name": "Dominican Coffee Experience",
+        "category": "Food",
+        "location": "Jarabacoa",
+        "description": "Discover Dominican coffee culture and learn about the production in the country's mountain regions.",
+        "image": "images/cafe-jarabacoa.jpg"
+    },
+    {
+        "name": "Playa Rincón",
+        "category": "Beaches",
+        "location": "Las Galeras, Samaná",
+        "description": "Relax on one of Samaná's beautiful beaches, surrounded by tropical scenery and crystal-clear water.",
+        "image": "images/adventure.jpeg"
+    }
+]

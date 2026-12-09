@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences | Discover DR</title>
+    <meta name="description"
+        content="Explore Dominican Republic adventures, culture, food, and unforgettable experiences.">
+    <meta name="author" content="John Agramonte">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/experiences.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">Discover DR</a>
+
+            <button id="menu-button" aria-label="Open Navigation">
+                ☰
+            </button>
+
+            <nav id="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="experiences.html">Experiences</a></li>
+                    <li><a href="plan.html">Plan Your Trip</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="experiences">
+            <h1>Discover Your Next Experiences</h1>
+            <p>Adventure, culture, food, and unforgettable moments.</p>
+
+            <label for="category-filter">Explore by Category:</label>
+
+            <select id="category-filter">
+                <option value="All">All Experiences</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Nature">Nature</option>
+                <option value="Water Activities">Water Activities</option>
+                <option value="Culture">Culture</option>
+                <option value="Food">Food</option>
+                <option value="Beaches">Beaches</option>
+            </select>
+
+            <div class="experience-grid" id="experience-list">
+
+            </div>
+        </section>
+
+        <section class="plan-cta">
+            <h2>Ready to Discover the Dominican Republic?</h2>
+            <p>
+                Start planning your journey and experience the beauty,
+                culture, and unforgettable adventures of our island.
+            </p>
+            <a href="plan.html" class="cta-button">Plan Your Trip</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Discover DR </p>
+        <p>Dominican Republic Travel Guide</p>
+    </footer>
+
+</body>
+
+</html>

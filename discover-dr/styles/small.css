@@ -1,0 +1,410 @@
+:root {
+
+    /*Primary colors */
+    --primary-color: #123f3a;
+    --secondary-color: #41645a;
+    --accent-color: #c94f35;
+
+    /* Background colors */
+    --background-color: #f8f6ef;
+    --white-color: #ffffff;
+    --soft-beige: #eeeadf;
+    --muted-sand: #d9d7b2;
+
+    /* Green Variations */
+    --muted-green: #5a6d66;
+    --sage-color: #c3d4c9;
+    --light-sage: #d0ded5;
+
+    /* Text */
+    --text-color: #333333;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1rem;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: var(--white-color);
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+#menu-button {
+    background: none;
+    border: none;
+    color: var(--white-color);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+#navigation {
+    display: none;
+    width: 100%;
+}
+
+#navigation.open {
+    display: block;
+}
+
+#navigation ul {
+    list-style: none;
+}
+
+#navigation a {
+    display: block;
+    color: var(--white-color);
+    text-decoration: none;
+    padding: 0.8rem;
+}
+
+/*HERO SECTION */
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    margin-bottom: 1.5rem;
+}
+
+/* BUTTON */
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+.introduction h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* FEATURED DESTINATIONS */
+
+.featured-destinations {
+    padding: 3rem 1.5rem;
+    background-color: var(--soft-beige);
+    text-align: center;
+}
+
+.featured-destinations h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.featured-destinations>p {
+    color: var(--muted-green);
+    margin-bottom: 2rem;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.destination-card {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.destination-info {
+    padding: 1.5rem;
+}
+
+.destination-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.destination-info p {
+    color: var(--muted-green);
+}
+
+/* EXPERIENCES SECTION */
+
+.experiences {
+    padding: 4rem 1.5rem;
+    background-color: var(--background-color);
+    text-align: center;
+}
+
+.experiences h1 {
+    color: var(--primary-color);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.experiences h2 {
+    color: var(--primary-color);
+    margin: 1rem;
+}
+
+.experiences>p {
+    color: var(--muted-green);
+    margin-bottom: 2rem;
+}
+
+.experiences label[for="category-filter"] {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-right: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.experiences #category-filter {
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--sage-color);
+    border-radius: 8px;
+    background-color: var(--white-color);
+    color: var(--primary-color);
+    font: inherit;
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.experience-card {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.experience-info {
+    padding: 1.5rem;
+}
+
+.experience-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.experience-info p {
+    color: var(--muted-green);
+}
+
+/* PLAN YOUR TRIP CTA */
+
+.plan-cta {
+    padding: 4rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.plan-cta h2 {
+    margin-bottom: 1rem;
+}
+
+.plan-cta p {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    text-decoration: none;
+    padding: 0.9rem 2rem;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-3px);
+}
+
+/* PLAN YOUR TRIP PAGE */
+
+.plan-hero {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 5rem 1.5rem;
+}
+
+.plan-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.plan-hero h1 {
+    font-size: 2.3rem;
+    margin-bottom: 1rem;
+}
+
+.plan-hero p {
+    color: var(--sage-color);
+    line-height: 1.7;
+}
+
+.travel-essentials,
+.before-you-go {
+    padding: 4rem 1.5rem;
+    text-align: center;
+    background-color: var(--background-color);
+}
+
+.travel-essentials h2,
+.before-you-go h2,
+.explore h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.travel-essentials>p,
+.before-you-go>p {
+    color: var(--muted-green);
+    margin-bottom: 2rem;
+}
+
+.essentials-grid,
+.trips-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.essential-card,
+.tip-card {
+    background-color: var(--white-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.essential-card h3,
+.tip-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.8rem;
+}
+
+.essential-card p,
+.tip-card p {
+    color: var(--muted-green);
+    line-height: 1.7;
+}
+
+.explore-more {
+    background-color: var(--soft-beige);
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.explore-more p {
+    color: var(--muted-green);
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 1.5rem;
+}

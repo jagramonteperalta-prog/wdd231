@@ -1,0 +1,123 @@
+@media (min-width: 768px) {
+    /* Larger screen styles */
+
+    .header-content {
+        display: flex;
+        flex-direction: row;
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    nav ul li {
+        list-style: none;
+    }
+
+    nav a {
+        text-decoration: none;
+    }
+
+    main {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .hero {
+        min-height: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .destination-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
+    .hero-content {
+        max-width: 700px;
+        text-align: center;
+        padding: 3rem;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .plan-cta {
+        padding: 5rem 3rem;
+    }
+
+    .plan-cta p {
+        max-width: 650px;
+        margin: 0 auto 2rem;
+    }
+
+    #navigation {
+        display: block;
+    }
+
+    #navigation ul {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        list-style: none;
+    }
+
+    #navigation a {
+        color: var(--white-color);
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
+
+    #navigation ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    #navigation a:hover {
+        color: var(--muted-sand);
+    }
+
+    .plan-hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .essentials-grid,
+    .tips-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .travel-essentials,
+    .before-you-go {
+        padding: 5rem 3rem;
+    }
+
+    .explore-more {
+        padding: 5rem 3rem;
+    }
+
+    footer {
+        padding: 2rem;
+        text-align: center;
+    }
+}

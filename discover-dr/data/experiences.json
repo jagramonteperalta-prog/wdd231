@@ -4,7 +4,7 @@
         "category": "Adventure",
         "location": "Puerto Plata",
         "description": "Explore a series of beautiful waterfalls and natural pools surrounded by tropical vegetation.",
-        "image": "images/adventure.jpeg"
+        "image": "images/27-charcos.jpg"
     },
     {
         "name": "Pico Duarte Hiking",
@@ -18,7 +18,7 @@
         "category": "Adventure",
         "location": "Samaná",
         "description": "Hike through lush tropical vegetation to discover one of the Dominican Republic's most beautiful waterfalls.",
-        "image": "images/adventure.jpeg"
+        "image": "images/adventure.jpg"
     },
     {
         "name": "Los Tres Ojos",
@@ -102,6 +102,6 @@
         "category": "Beaches",
         "location": "Las Galeras, Samaná",
         "description": "Relax on one of Samaná's beautiful beaches, surrounded by tropical scenery and crystal-clear water.",
-        "image": "images/adventure.jpeg"
+        "image": "images/playa-rincon.jpg"
     }
 ]
